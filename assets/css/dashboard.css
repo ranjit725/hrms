@@ -1,0 +1,21 @@
+.dashboard-card{
+    border:none;
+    border-radius:16px;
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+}
+
+.dashboard-card .card-body{
+    text-align:center;
+}
+
+.dashboard-card h5{
+    color:#6c757d;
+}
+
+.dashboard-card h3{
+    font-weight:600;
+}
